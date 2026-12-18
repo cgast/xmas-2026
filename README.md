@@ -1,23 +1,48 @@
-# Gans gerecht!
+<div align="center">
 
-Der Gans Simulator für unser jährliches Gansessen.
+# 🪿 Gans gerecht! 🔪
 
-Serves `index.html` via nginx in Docker Compose. The page and nginx config are baked into the image (no bind mounts).
+**Der Gans Simulator für unser jährliches Gansessen.**
 
-## Local
+*Zwei Gänse, zehn hungrige Gäste. Wer teilt am gerechtesten?*
 
-```bash
-docker compose up -d --build
-```
-
-Open http://localhost:8080 (override the port with `PORT=3000 docker compose up -d`). The host port comes from `compose.override.yaml`, which Compose loads automatically.
-
-Stop with `docker compose down`.
-
-## Coolify
-
-Coolify deploys `compose.yaml` only, which exposes port 80 to its proxy without binding a host port. Set the domain on the `web` service in Coolify.
+</div>
 
 ---
 
-Gans Galore! 🪿
+## 🍽️ Worum geht's?
+
+Gustav, der Prachtvogel, und Gerda, die Zierliche, liegen auf der Tafel. Zehn Gäste warten. Du hast das Messer.
+
+Ziel ist, beide Gänse zusammen in **10 Portionen** zu teilen, jede mit genau **10 %** der gesamten Gans. Der Haken: Gustav und Gerda sind nicht gleich groß.
+
+## 🎮 So wird gespielt
+
+1. **Namen eintragen** und „Messer wetzen“.
+2. **Quer über eine Gans wischen.** Jeder Wisch ist ein gerader Schnitt durch die ganze Gans.
+3. **Genau 10 Portionen** schneiden. Krümel zählen nicht.
+4. **Servieren** und das Urteil abwarten.
+5. Handy weitergeben: **Nächste Person ans Messer!**
+
+## 🏆 Punkte & Titel
+
+Jede Portion wird mit den idealen 10 % verglichen. Je kleiner die durchschnittliche Abweichung, desto mehr Punkte (0 bis 100).
+
+Alle 5 Punkte gibt es einen neuen Titel, vom **Gänsemassaker** bis zum fast unerreichbaren **Gänsegott**. Alle Ergebnisse landen auf der **Tafel der Gerechtigkeit**, mit Auszeichnungen für die gerechteste Hand und die fetteste und mickrigste Portion.
+
+> 💡 Die Tafel wird im Browser gespeichert (`localStorage`). Am besten spielen alle reihum auf **einem** Gerät.
+
+## 🚀 Starten
+
+Alles steckt in einer einzigen Datei: [`index.html`](index.html). Kein Build, keine Abhängigkeiten.
+
+- **Lokal:** `index.html` im Browser öffnen.
+- **Online:** Datei auf einem beliebigen Static Host ablegen, z. B. GitHub Pages oder Coolify mit dem Build Pack „Static“.
+
+---
+
+<div align="center">
+
+**Gans Galore!** 🪿🎄
+
+</div>
