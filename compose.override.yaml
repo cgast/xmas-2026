@@ -1,6 +1,0 @@
-# Local development only: publishes the site on the host.
-# Auto-loaded by `docker compose up`; Coolify uses `-f compose.yaml` and ignores it.
-services:
-  web:
-    ports:
-      - "${PORT:-8080}:80"
