@@ -6,6 +6,8 @@
 
 *Zwei Gänse, zehn hungrige Gäste. Wer teilt am gerechtesten?*
 
+### [▶️ Jetzt spielen](https://cgast.github.io/xmas-2026/)
+
 </div>
 
 ---
@@ -37,7 +39,7 @@ Alle 5 Punkte gibt es einen neuen Titel, vom **Gänsemassaker** bis zum fast une
 Alles steckt in einer einzigen Datei: [`index.html`](index.html). Kein Build, keine Abhängigkeiten.
 
 - **Lokal:** `index.html` im Browser öffnen.
-- **Online:** Datei auf einem beliebigen Static Host ablegen, z. B. GitHub Pages oder Coolify mit dem Build Pack „Static“.
+- **Online:** Läuft direkt auf GitHub Pages unter **https://cgast.github.io/xmas-2026/** (Branch `main`, Ordner `/`). Jeder andere Static Host geht auch.
 
 ---
 
